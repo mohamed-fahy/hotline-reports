@@ -1,0 +1,10 @@
+{
+  "name": "تقرير مكالمات الخط الساخن",
+  "short_name": "مكالمات 137",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f3f4",
+  "theme_color": "#581526",
+  "dir": "rtl",
+  "lang": "ar"
+}
